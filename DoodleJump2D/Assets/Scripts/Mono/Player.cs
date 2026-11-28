@@ -28,6 +28,7 @@ public class Player : MonoBehaviour
     private void FixedUpdate()
     {
         rb.linearVelocityX = directionX * speed;
+
         if (transform.position.x > screenWidth)
         {
             transform.position = new Vector2(-screenWidth, transform.position.y);
