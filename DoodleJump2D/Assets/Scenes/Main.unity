@@ -149,11 +149,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LevelGenerator
   playerT: {fileID: 390454539}
-  platformPrefab: {fileID: 4125696281096752300, guid: 3cdcc073123a6f94cab2c82f76d3368c, type: 3}
+  platformPrefabs:
+  - {fileID: 4125696281096752300, guid: 3cdcc073123a6f94cab2c82f76d3368c, type: 3}
+  - {fileID: 4283942981947375628, guid: 714b1ea1ce5276a4ca22d56cef4826da, type: 3}
   minX: -2.2
   maxX: 2.2
-  minYGap: 1
-  maxYGap: 1.5
+  minYGap: 2.2
+  maxYGap: 3.5
   spawnAheadDist: 12
 --- !u!4 &152198382
 Transform:
