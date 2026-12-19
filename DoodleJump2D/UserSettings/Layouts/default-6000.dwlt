@@ -69,8 +69,8 @@ MonoBehaviour:
     y: 0
     width: 407.19995
     height: 716.8
-  m_MinSize: {x: 276, y: 76}
-  m_MaxSize: {x: 4001, y: 4026}
+  m_MinSize: {x: 275, y: 50}
+  m_MaxSize: {x: 4000, y: 4000}
   m_ActualView: {fileID: 15}
   m_Panes:
   - {fileID: 15}
@@ -633,7 +633,7 @@ MonoBehaviour:
     m_SkipHidden: 0
     m_SearchArea: 0
     m_Folders:
-    - Assets/Scripts/Mono
+    - Assets/Prefabs
     m_Globs: []
     m_ProductIds: 
     m_AnyWithAssetOrigin: 0
@@ -643,7 +643,7 @@ MonoBehaviour:
   m_ViewMode: 1
   m_StartGridSize: 64
   m_LastFolders:
-  - Assets/Scripts/Mono
+  - Assets/Prefabs
   m_LastFoldersGridSize: -1
   m_LastProjectPath: C:\Works\Project\Unity\DoodleJump\Unity2D13000DoodleJump\DoodleJump2D
   m_LockTracker:
@@ -652,14 +652,14 @@ MonoBehaviour:
   m_FolderTreeState:
     scrollPos: {x: 0, y: 120}
     m_SelectedIDs:
-    - m_Data: 51254
+    - m_Data: 51190
     m_LastClickedID:
-      m_Data: 51254
+      m_Data: 51190
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 50860
-    - m_Data: 50862
-    - m_Data: 51164
+    - m_Data: 50890
+    - m_Data: 50892
+    - m_Data: 51194
     - m_Data: 1000000000
     - m_Data: 2147483647
     m_RenameOverlay:
@@ -694,8 +694,8 @@ MonoBehaviour:
       m_Data: 0
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 50860
-    - m_Data: 50862
+    - m_Data: 50890
+    - m_Data: 50892
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -729,6 +729,7 @@ MonoBehaviour:
     - m_Data: 50998
     - m_Data: 51108
     - m_Data: 51320
+    - m_Data: 51214
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1475,9 +1476,9 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
-    m_Target: {x: 1.3838282, y: 0.09358585, z: -0.084660135}
+    m_Target: {x: 2.1478515, y: -0.91685736, z: -0.06285069}
     speed: 2
-    m_Value: {x: 1.3838282, y: 0.09358585, z: -0.084660135}
+    m_Value: {x: 2.1478515, y: -0.91685736, z: -0.06285069}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -1527,9 +1528,9 @@ MonoBehaviour:
     speed: 2
     m_Value: {x: 0, y: 0, z: 0, w: 1}
   m_Size:
-    m_Target: 9.469201
+    m_Target: 7.2882442
     speed: 2
-    m_Value: 9.469201
+    m_Value: 7.2882442
   m_Ortho:
     m_Target: 1
     speed: 2
